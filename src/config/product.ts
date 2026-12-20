@@ -6,6 +6,10 @@
  * single constant and opens in the same tab.
  */
 
+import editorialSculptureStilllife from '../assets/images/editorial_sculpture_stilllife_1797366253682.jpg';
+import silkDraperyEditorial from '../assets/images/silk_drapery_editorial_1797366252428.jpg';
+import workbookDeskEditorial from '../assets/images/workbook_desk_editorial_1797366255409.jpg';
+
 export const SELAR_CHECKOUT_URL = 'PASTE_SELLAR_PRODUCT_LINK_HERE';
 
 export function isSelarCheckoutConfigured(): boolean {
@@ -31,9 +35,9 @@ export const PRODUCT_CONFIG = {
     name: 'Elizabeth Adewale',
     designation: 'Certified Holistic Sex Educator',
     fullCredentials: 'Certified Holistic Sex Educator & Public Health Professional (MSc/MPH)',
-    portraitUrl: '/assets/aistudio/WhatsApp_Image_2026-12-15_at_21.45.34_9e72d0d5.jpeg',
+    portraitUrl: './assets/aistudio/WhatsApp_Image_2026-12-15_at_21.45.34_9e72d0d5.jpeg',
     alternateEducatorPhotoUrl:
-      '/assets/aistudio/WhatsApp_Image_2026-12-15_at_21.45.34__1__3b93c60d.jpeg',
+      './assets/aistudio/WhatsApp_Image_2026-12-15_at_21.45.34__1__3b93c60d.jpeg',
     bioParagraphs: [
       'Elizabeth Adewale is a certified holistic sex educator and public health professional (MSc/MPH) dedicated to advancing evidence-based sexual and reproductive health education.',
       'Reaching over 500,000 followers online and collaborating with leading health organizations across Nigeria, she empowers individuals with practical, science-backed knowledge about their bodies, intimacy, and reproductive choices.',
@@ -59,11 +63,11 @@ export const PRODUCT_CONFIG = {
     currency: 'NGN',
   },
   assets: {
-    officialCoverUrl: '/assets/aistudio/Front_Cover_213baae4.png',
-    officialBackCoverUrl: '/assets/aistudio/Back_Cover_2_600cde11.png',
-    sculptureEditorialUrl: '/src/assets/images/editorial_sculpture_stilllife_1797366253682.jpg',
-    silkDraperyEditorialUrl: '/src/assets/images/silk_drapery_editorial_1797366252428.jpg',
-    workbookDeskEditorialUrl: '/src/assets/images/workbook_desk_editorial_1797366255409.jpg',
+    officialCoverUrl: './assets/aistudio/Front_Cover_213baae4.png',
+    officialBackCoverUrl: './assets/aistudio/Back_Cover_2_600cde11.png',
+    sculptureEditorialUrl: editorialSculptureStilllife,
+    silkDraperyEditorialUrl: silkDraperyEditorial,
+    workbookDeskEditorialUrl: workbookDeskEditorial,
   },
   legalLinks: {
     contact: {
