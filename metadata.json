@@ -1,0 +1,6 @@
+{
+  "name": "The Pleasure Blueprint",
+  "description": "Discover The Pleasure Blueprint by Elizabeth Adewale, a practical educational guide and workbook to help you understand your body, explore pleasure and build sexual confidence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
